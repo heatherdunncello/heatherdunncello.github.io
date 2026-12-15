@@ -16,7 +16,7 @@ mtna_number: 911857
 
 # homepage tiles
 tiles-source: pages # accepts "posts" or "pages"
-tiles-count: 6
+tiles-count: 4
 
 # social settings (key must match name of font awesome icon)
 # see https://fontawesome.com/icons?d=gallery&p=2&s=brands
@@ -26,10 +26,10 @@ socials:
   GitHub: 
   GitLab:
   Google-Plus:
-  Instagram: https://www.instagram.com/interlopingcellist/
+  Instagram:
   LinkedIn: 
   Twitter:
-  Facebook: https://www.facebook.com/interlopingcellist
+  Facebook:
   Slack:
 
 # build settings
