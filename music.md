@@ -15,17 +15,8 @@ nav-menu: true
 		<header class="major">
 			<h2>Performance Samples</h2>
 		</header>
-		<p>In progress, check back later for more!  In the meantime, there are some performance samples available on <a href="https://www.instagram.com/interlopingcellist/">my Instagram</a>.</p>
+		<p><a href="https://www.youtube.com/watch?v=UFfWiLshb0E">A Media Luz - Three to Tango with Daniela Bisenius</a></p>
+		<p><a href="https://www.youtube.com/watch?v=Y8FhsWnOn8k">Three to Tango - La Yumba on the Beach!</a></p>
+		<p><a href="https://www.youtube.com/watch?v=NjAUzj6P_kk&feature=youtu.be"> Oblivion - Three to Tango with Daniela Bisenius</a></p>
 	</div>
 </section>
-
-<!-- Two -->
-<section id="two">
-	<div class="inner">
-		<header class="major">
-			<h2>Teaching Samples</h2>
-		</header>
-		<p>In progress, check back later for more!</p>
-	</div>
-</section>
-</div>

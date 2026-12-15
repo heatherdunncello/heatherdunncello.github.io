@@ -17,12 +17,12 @@ nav-menu: true
 		</header>
 		<h4>In-Person Lessons (Fine Arts Building)</h4>
 		<ul>
-		<li>$100 for a 50-minute lesson (Saturdays only)</li>
+		<li>$105 for a 50-minute lesson (Saturdays only)</li>
 		</ul>
 		<h4>Video Lessons</h4>
 		<ul>
-		<li>$75 for a 60-minute lesson</li>
-		<li>$40 for a 30-minute lesson</li>
+		<li>$85 for a 60-minute lesson</li>
+		<li>$48 for a 30-minute lesson</li>
 		</ul>
 		<h4>Home Lessons</h4>
 		<ul>
